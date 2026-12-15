@@ -1,7 +1,6 @@
 # melee-nx
 
-Super Smash Bros. Melee on Nintendo Switch, built as a native homebrew NRO from
-[melee-pc](https://github.com/999sian/melee-pc). The game compiles directly to
+Super Smash Bros. Melee on Nintendo Switch. The game compiles directly to
 AArch64; rendering uses Aurora GX and Dawn, drawn natively with deko3d. A launcher handles mods,
 your Slippi account and game data.
 
@@ -10,18 +9,6 @@ the Switch integration and patches, with no game assets or vendored game source.
 
 [Build and install](BUILDING.md) · [Contribute](CONTRIBUTING.md) ·
 [Documentation](docs/README.md)
-
-## Status
-
-Playable, with performance work ongoing. Menus, gameplay, audio, controller
-remapping, and sideways single Joy-Cons work. Geometry can appear late while
-shader pipelines compile, and busy scenes and load transitions still hitch.
-Audio latency and sustained 60 FPS remain open work.
-
-A September 21, 2026 capture of a four-fighter game at 720p and stock clocks
-averaged **55.4 FPS** over a representative seven-minute window. A later scene
-averaged **42.4 FPS**. These describe one recorded session; subsequent feature
-builds have not been measured under the same conditions.
 
 ## Install
 
@@ -72,8 +59,6 @@ described in [docs/DEKO3D.md](docs/DEKO3D.md).
 - [melee-pc](https://github.com/999sian/melee-pc), by 999sian, and its vendored Aurora fork
 - [Aurora](https://github.com/encounter/aurora) and [Dawn](https://dawn.googlesource.com/dawn), including encounter's Switch work
 - [Dusklight-NX](https://github.com/souldbminerr/dusklight-nx), for the SDL backend and CPU techniques
-- [KartPad-NX](https://github.com/KawaiiBunga/Kartpad-NX), for Switch toolchain and platform integration work
-- [KartPadNX](https://github.com/KawaiiBunga/KartPadNX) and [SwitchWaker](https://github.com/centollOS/SwitchWaker), for the deko3d renderer, its shader compiler and the allocator fix
 - [Melee Unlocked](https://github.com/Hero88go/melee-unlocked), by Hero88go, the base for the launcher's mod catalog, costume identification and Slippi account handling
 - [devkitPro](https://devkitpro.org/), for devkitA64 and libnx
 
