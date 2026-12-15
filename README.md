@@ -1,5 +1,3 @@
-<img src="icon.png" alt="Melee NX icon" width="96" align="right">
-
 # melee-nx
 
 Super Smash Bros. Melee on Nintendo Switch, built as a native homebrew NRO from
@@ -86,4 +84,8 @@ Game source under `ref/melee-pc/src/melee` and `ref/melee-pc/src/sysdolphin`
 remains Nintendo's property and is not licensed by this project. Do not commit
 game source, disc images, or extracted assets.
 
-You can support this and my other projects on [Ko-fi](https://ko-fi.com/kawaiibunga).
+## Support My Work
+
+If you find my projects useful, consider supporting me on Ko-fi! Your support helps me continue creating and maintaining cool and useful things.
+
+[![Support me on Ko-fi](https://cdn.prod.website-files.com/5c14e387dab576fe667689cf/670f5a02fcf48af59c591185_support_me_on_kofi_dark.avif)](https://ko-fi.com/kawaiibunga)
